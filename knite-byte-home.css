@@ -1,0 +1,299 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+
+.navbar{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background: rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(1px);
+  padding: 20px 0;
+  /* transition: background 0.3s ease; */
+}
+
+
+.nav-container{
+  height: 70px;
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-right: 7rem;
+}
+
+.logo img{
+  height: 55px;
+  /* background-color: #C77BF4; */
+  margin-left: 60px;
+  margin-top: 12px;
+}
+
+.nav-links{
+  list-style: none;
+  /* background-color: #FF5672; */
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a{
+  color: #fff;
+  text-decoration: none;
+  font-size: 19px;
+  font-weight: lighter;
+  position: relative;
+}
+
+
+
+
+
+
+
+
+
+
+.one{
+  background: rgb(255,255,255,0.4) url(./img/home-img/home-background.svg) no-repeat center/cover;
+  height: 100vh;
+  text-align: center;
+  align-content: center;
+}
+
+.order-food{
+  /* padding-top: 10%; */
+  color: white;
+  font-family: Nunito;
+  font-size: 100px;
+  white-space: wrap;
+}
+
+.store{
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+
+
+
+.two{
+  height: 100vh;
+  text-align: center;
+  padding: 3rem;
+  font-weight: lighter;
+  font-size: 20px;
+  /* background-color: aqua; */
+}
+
+
+.feature{
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  align-items: center;
+  margin-top: 5rem;
+  padding: 5rem;
+  /* background-color: aqua; */
+}
+
+.two h1{
+  font-size: 50px;
+}
+
+.feature img{
+  height: 180px;
+  width: 180px;
+}
+
+.three{
+  background: rgb(255,255,255,0.4) url(./img/home-img/home-banner-1.webp) no-repeat center/cover;
+  height: 130vh;
+  text-align: center;
+  align-content: center;
+  text-transform: uppercase;
+  color: white;
+  font-size: 45px;
+}
+
+.four{
+  background:  url(./img/home-img/home-banner-2.webp) no-repeat center/cover;
+  color: white;
+  height: 130vh;
+  align-content: center;
+  text-align: center;
+  font-size: 50px;
+  text-transform: uppercase;
+}
+
+.four button{
+  background-color: rgb(255, 255, 255, 0);
+  border-radius: 30px;
+  padding: 10px 30px;
+  /* border: 2px; */
+  border-color: white;
+  color: white;
+  font-size: 25px;
+  margin-top: 14rem;
+  /* font-weight: bold; */
+}
+
+
+.five{
+  text-align: center;
+  height: 130vh;
+  padding: 40px 0;
+}
+
+.connect-us{
+  font-size: 55px;
+  margin: 0 0 40px 0;
+}
+
+.grid-class{
+  display: grid;
+  grid-template-columns: 1fr 1fr 2fr;
+  column-gap: 5rem;
+  padding: 2rem;
+  text-align: left;
+  /* align-items: left; */
+}
+
+
+
+
+
+
+
+.foot{
+  background: linear-gradient(90deg, #C77BF4 0%, #FF5672 100%);
+  text-align: center;
+  padding: 1rem;
+  color: white;
+}
+
+
+
+/* ================= RESPONSIVE ================= */
+
+/* Laptop */
+@media (max-width: 1200px){
+  .nav-links{
+    gap: 20px;
+  }
+
+  .order-food{
+    font-size: 75px;
+  }
+
+  .grid-class{
+    column-gap: 5rem;
+  }
+}
+
+/* Tablet */
+@media (max-width: 992px){
+  .nav-links{
+    gap: 15px;
+  }
+
+  .nav-links a{
+    font-size: 17px;
+  }
+
+  .store{
+    flex-direction: column;
+  }
+
+  .feature{
+    flex-direction: column;
+    padding: 3rem;
+  }
+
+  .grid-class{
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .three,
+  .four{
+    font-size: 36px;
+    height: 100vh;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px){
+  .navbar{
+    padding: 10px 0;
+  }
+
+  .logo img{
+    height: 45px;
+    margin-top: 10px;
+  }
+  .store{
+    flex-direction: row;
+    justify-content: center;
+    gap: 1rem;
+  }
+  .store img{
+    width: 140px;
+    height: auto;
+  }
+
+  .nav-links{
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  .nav-links a{
+    font-size: 15px;
+  }
+
+  .order-food{
+    font-size: 38px;
+    padding: 0 10px;
+  }
+
+  .one,
+  .two,
+  .three,
+  .four,
+  .five{
+    height: auto;
+    padding: 4rem 1rem;
+  }
+
+  .feature img{
+    width: 120px;
+    height: 120px;
+  }
+
+  .three,
+  .four{
+    font-size: 26px;
+  }
+
+  .four button{
+    font-size: 18px;
+    margin-top: 3rem;
+  }
+
+  .connect-us{
+    font-size: 38px;
+  }
+
+  .grid-class{
+    grid-template-columns: 1fr;
+    padding: 1rem;
+  }
+}
